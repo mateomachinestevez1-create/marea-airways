@@ -1,12 +1,13 @@
 
 
 
+
 {
   "name": "Marea Airways",
   "color": "turquoise",
   "bgcolor": "darkblue",
   "aircrafts": {
-    "2871": {
+    "a320": {
       "name": "Airbus a320neo",
       "liveries": [
         {
@@ -23,4 +24,3 @@
     }
   }
 }
-
