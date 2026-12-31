@@ -1,18 +1,19 @@
 
+
 {
   "name": "Marea Airways",
   "color": "turquoise",
   "bgcolor": "darkblue",
   "aircrafts": {
-"aircrafts": {
-  "2871": {
-    "name": "Airbus a320neo",
-    "liveries": [],
-    "labels": [
-      "Texture"
-    ]
+    "2871": {
+      "name": "Airbus A320neo",
+      "liveries": [
+        {
+          "name": "Marea Airways",
+          "texture": "https://raw.githubusercontent.com/mateomachinestevez1-create/marea-airways/main/Marea%20Airways%20A320neo%20Livery%20Template.png",
+          "credits": "Marea Airways"
+        }
+      ]
+    }
   }
 }
-}
-}
-
